@@ -1,0 +1,762 @@
+{
+  "generatedAt": "2026-12-09T11:18:39.549Z",
+  "runtimeMs": 7962,
+  "engineFinalCredibility": 0.995,
+  "triageLog": [
+    {
+      "id": "CTRL-CRANK",
+      "name": "Elastic Word-Salad Theory (Negative Control)",
+      "rung": "Control",
+      "K": 3,
+      "triageScore": 0,
+      "falsifiedBoundaries": [],
+      "verdict": "REJECTED_ELASTIC_CRANK"
+    },
+    {
+      "id": "CTRL-BLOAT",
+      "name": "Overengineered Epicycle Bloat (Negative Control)",
+      "rung": "Control",
+      "K": 2,
+      "triageScore": 0.049,
+      "falsifiedBoundaries": [
+        "Single parameter limit"
+      ],
+      "verdict": "REJECTED_LOW_AMORTIZATION_BLOAT"
+    },
+    {
+      "id": "RUNG-0",
+      "name": "Origami-Maxwell-Pincer Adaptive LOD Atlas",
+      "rung": "Rung 0 ({1})",
+      "K": 4,
+      "triageScore": 0.8936,
+      "falsifiedBoundaries": [
+        "Unbroken SO(2) Goldstone symmetry (V=0)",
+        "Non-reciprocal curl (gamma>0) tears Maxwell polygon",
+        "Off-lattice 2D DEM Eshelby quadrupolar unloading (65.2% unload) breaks unsigned contact clusters (AUC=0.5243); Hessian lambda_min survives (AUC=0.7292)"
+      ],
+      "verdict": "PROMOTED_TRACK_1"
+    },
+    {
+      "id": "RUNG-1",
+      "name": "Cycle-Space Winding & Flux 2-Forms",
+      "rung": "Rung 1 (R+)",
+      "K": 3,
+      "triageScore": 0.8386,
+      "falsifiedBoundaries": [
+        "Symplectic curl (eps=0 -> zero dissipation)",
+        "Absorbing traps (0*Inf)",
+        "Discrete-time Floquet clock violates Q>=2"
+      ],
+      "verdict": "PROMOTED_TRACK_1"
+    },
+    {
+      "id": "GENESIS-BBP-CHI",
+      "name": "Recursive Bridges (BBP Wall, Physarum Genesis, Crypticity)",
+      "rung": "Meta-Bridge",
+      "K": 3,
+      "triageScore": 0.7783,
+      "falsifiedBoundaries": [
+        "Sub-BBP Blindness Wall (theta<=sqrt(D/N))",
+        "Sublinear plasticity (mu<1)",
+        "Cryptographic PRNG Wall"
+      ],
+      "verdict": "PROMOTED_TRACK_1"
+    },
+    {
+      "id": "RUNG-2",
+      "name": "Ultrametric Tree Geometry & Z2 Frustration Shattering",
+      "rung": "Rung 2 (Z2)",
+      "K": 3,
+      "triageScore": 0.8482,
+      "falsifiedBoundaries": [
+        "Mattis gauge-unfrustrated magnet (0% shattering)",
+        "Finite-N blur & paramagnetic melting (T>Tc)"
+      ],
+      "verdict": "PROMOTED_TRACK_1"
+    },
+    {
+      "id": "RUNG-3-4",
+      "name": "U(1) Berry / q-Machine Compression / Bell Obstruction & SU(2)",
+      "rung": "Rungs 3-4 (U(1)/SU(2))",
+      "K": 4,
+      "triageScore": 0.8846,
+      "falsifiedBoundaries": [
+        "Zero-crypticity Even process (0% quantum memory gain)",
+        "Critical decoherence wall p_crit = 1 - 1/sqrt(2)"
+      ],
+      "verdict": "PROMOTED_TRACK_1"
+    }
+  ],
+  "rung0": {
+    "origamiVertex": {
+      "anglesDeg": [
+        45,
+        50,
+        135,
+        130
+      ],
+      "k2": -16.902515,
+      "extrema": [
+        {
+          "thDeg": -5.91909507213644,
+          "r1Deg": 82.29764315718809,
+          "E": 3.259030005846601,
+          "curv": 64.50891826248473,
+          "closeErr": 2.3592239273284576e-16
+        },
+        {
+          "thDeg": 22.90557502708838,
+          "r1Deg": -147.44165379461813,
+          "E": 6.105170035592783,
+          "curv": -8.644249265721271,
+          "closeErr": 4.079219866531555e-16
+        },
+        {
+          "thDeg": 87.59958842007967,
+          "r1Deg": -172.93924194855038,
+          "E": 5.397196287097884,
+          "curv": 1.7547243753579522,
+          "closeErr": 3.516999440976217e-16
+        }
+      ],
+      "spinodalDeg": 2.254,
+      "tauSnap": 13.72677,
+      "jumpDeg": 174.88,
+      "dE_snap": 38.51262,
+      "landingCloseErr": 3.8632111920629695e-16
+    },
+    "maslov2D": [
+      {
+        "T": 0.5,
+        "integralDetH": 11.996,
+        "vertexFracPct": 17.15,
+        "creaseDetH": 1.8006558742666285,
+        "creaseTrH": 2.97,
+        "faceDetH": 2.0670634604659828
+      },
+      {
+        "T": 0.15,
+        "integralDetH": 12,
+        "vertexFracPct": 74.57,
+        "creaseDetH": 0.01815925037132379,
+        "creaseTrH": 6.67,
+        "faceDetH": 0.0003678340783276381
+      },
+      {
+        "T": 0.04,
+        "integralDetH": 12,
+        "vertexFracPct": 99.89,
+        "creaseDetH": 2.911249690763551e-13,
+        "creaseTrH": 25,
+        "faceDetH": 6.469003564795522e-23
+      }
+    ],
+    "gaussBonnet3D": [
+      {
+        "h": 0,
+        "defect": 0,
+        "sphArea": 0,
+        "err": 0
+      },
+      {
+        "h": 0.7,
+        "defect": 0.79231964,
+        "sphArea": 0.79231964,
+        "err": 1.7763568394002505e-15
+      },
+      {
+        "h": 2,
+        "defect": 2.91891062,
+        "sphArea": 2.91891062,
+        "err": 1.3322676295501878e-15
+      }
+    ]
+  },
+  "scaling2D": {
+    "sizeScaling": [
+      {
+        "L": 16,
+        "N2": 256,
+        "curlAmp": 0,
+        "maxS": 124,
+        "rMean": 0.1957,
+        "r1Hit": 0.935,
+        "rSymWeb": 0.972,
+        "rDirWeb": 0.972,
+        "megaCount": 246,
+        "recallMeanPct": 0,
+        "recall1HitPct": 51.63,
+        "recallSymWebPct": 82.93,
+        "lodPct": 4.92,
+        "lodSpeedup": 20.3,
+        "angFluxPerEvent": 0
+      },
+      {
+        "L": 24,
+        "N2": 576,
+        "curlAmp": 0,
+        "maxS": 234,
+        "rMean": 0.1991,
+        "r1Hit": 0.9315,
+        "rSymWeb": 0.9758,
+        "rDirWeb": 0.9758,
+        "megaCount": 396,
+        "recallMeanPct": 0,
+        "recall1HitPct": 59.6,
+        "recallSymWebPct": 89.39,
+        "lodPct": 2.57,
+        "lodSpeedup": 38.9,
+        "angFluxPerEvent": 0
+      },
+      {
+        "L": 32,
+        "N2": 1024,
+        "curlAmp": 0,
+        "maxS": 456,
+        "rMean": 0.136,
+        "r1Hit": 0.9295,
+        "rSymWeb": 0.9758,
+        "rDirWeb": 0.9758,
+        "megaCount": 515,
+        "recallMeanPct": 0,
+        "recall1HitPct": 55.15,
+        "recallSymWebPct": 89.51,
+        "lodPct": 1.55,
+        "lodSpeedup": 64.7,
+        "angFluxPerEvent": 0
+      },
+      {
+        "L": 48,
+        "N2": 2304,
+        "curlAmp": 0,
+        "maxS": 582,
+        "rMean": 0.1036,
+        "r1Hit": 0.919,
+        "rSymWeb": 0.9753,
+        "rDirWeb": 0.9753,
+        "megaCount": 475,
+        "recallMeanPct": 0,
+        "recall1HitPct": 54.74,
+        "recallSymWebPct": 88.42,
+        "lodPct": 0.75,
+        "lodSpeedup": 133.4,
+        "angFluxPerEvent": 0
+      }
+    ],
+    "curlSweep": [
+      {
+        "L": 32,
+        "N2": 1024,
+        "curlAmp": 0,
+        "maxS": 296,
+        "rMean": 0.1628,
+        "r1Hit": 0.9244,
+        "rSymWeb": 0.9713,
+        "rDirWeb": 0.9713,
+        "megaCount": 486,
+        "recallMeanPct": 0,
+        "recall1HitPct": 52.67,
+        "recallSymWebPct": 85.6,
+        "lodPct": 1.56,
+        "lodSpeedup": 64.3,
+        "angFluxPerEvent": 0
+      },
+      {
+        "L": 32,
+        "N2": 1024,
+        "curlAmp": 0.15,
+        "maxS": 520,
+        "rMean": 0.1264,
+        "r1Hit": 0.848,
+        "rSymWeb": 0.9064,
+        "rDirWeb": 0.9662,
+        "megaCount": 520,
+        "recallMeanPct": 0,
+        "recall1HitPct": 52.5,
+        "recallSymWebPct": 77.31,
+        "lodPct": 1.79,
+        "lodSpeedup": 56,
+        "angFluxPerEvent": 11.25
+      },
+      {
+        "L": 32,
+        "N2": 1024,
+        "curlAmp": 0.3,
+        "maxS": 651,
+        "rMean": 0.1125,
+        "r1Hit": 0.7922,
+        "rSymWeb": 0.8396,
+        "rDirWeb": 0.9577,
+        "megaCount": 558,
+        "recallMeanPct": 0,
+        "recall1HitPct": 46.77,
+        "recallSymWebPct": 59.32,
+        "lodPct": 1.45,
+        "lodSpeedup": 68.7,
+        "angFluxPerEvent": 25.34
+      },
+      {
+        "L": 32,
+        "N2": 1024,
+        "curlAmp": 0.45,
+        "maxS": 711,
+        "rMean": 0.0964,
+        "r1Hit": 0.7535,
+        "rSymWeb": 0.7774,
+        "rDirWeb": 0.9517,
+        "megaCount": 495,
+        "recallMeanPct": 0,
+        "recall1HitPct": 50.3,
+        "recallSymWebPct": 43.43,
+        "lodPct": 1.16,
+        "lodSpeedup": 85.9,
+        "angFluxPerEvent": 40.17
+      },
+      {
+        "L": 32,
+        "N2": 1024,
+        "curlAmp": 0.6,
+        "maxS": 784,
+        "rMean": 0.0752,
+        "r1Hit": 0.665,
+        "rSymWeb": 0.6735,
+        "rDirWeb": 0.9472,
+        "megaCount": 536,
+        "recallMeanPct": 0,
+        "recall1HitPct": 38.81,
+        "recallSymWebPct": 24.44,
+        "lodPct": 1.06,
+        "lodSpeedup": 94.2,
+        "angFluxPerEvent": 59.03
+      }
+    ],
+    "maxwellDefect": [
+      {
+        "gamma": 0,
+        "defect": 0
+      },
+      {
+        "gamma": 0.1,
+        "defect": 0.04759
+      },
+      {
+        "gamma": 0.25,
+        "defect": 0.11898
+      },
+      {
+        "gamma": 0.5,
+        "defect": 0.23796
+      }
+    ]
+  },
+  "peerReviewAudit": {
+    "baselinesSym": {
+      "curlAmp": 0,
+      "oracleTheta": 0.78,
+      "globalMean": {
+        "r": 0.1475,
+        "auc": 0.6626
+      },
+      "upperTail": {
+        "r": 0.1384,
+        "auc": 0.6617
+      },
+      "localPatch7x7": {
+        "r": 0.4243,
+        "auc": 0.8453
+      },
+      "neumannSym": {
+        "r": 0.6575,
+        "auc": 0.8554
+      },
+      "neumannDir": {
+        "r": 0.6575,
+        "auc": 0.8554
+      },
+      "oracleStaticPercolation": {
+        "r": 0.9313,
+        "auc": 0.9458
+      },
+      "pincerSym": {
+        "r": 0.9778,
+        "auc": 0.9842
+      },
+      "helmholtzDirPincer": {
+        "r": 0.9778,
+        "auc": 0.9842
+      }
+    },
+    "baselinesCurl": {
+      "curlAmp": 0.45,
+      "oracleTheta": 0.7,
+      "globalMean": {
+        "r": 0.0729,
+        "auc": 0.595
+      },
+      "upperTail": {
+        "r": 0.0949,
+        "auc": 0.6256
+      },
+      "localPatch7x7": {
+        "r": 0.299,
+        "auc": 0.7658
+      },
+      "neumannSym": {
+        "r": 0.6759,
+        "auc": 0.866
+      },
+      "neumannDir": {
+        "r": 0.7172,
+        "auc": 0.8949
+      },
+      "oracleStaticPercolation": {
+        "r": 0.7736,
+        "auc": 0.9262
+      },
+      "pincerSym": {
+        "r": 0.7812,
+        "auc": 0.8977
+      },
+      "helmholtzDirPincer": {
+        "r": 0.9557,
+        "auc": 0.9754
+      }
+    },
+    "demOffLattice": {
+      "N": 64,
+      "phi": 0.9,
+      "initZ": 4.88,
+      "steadySteps": 240,
+      "plasticDrops": 15,
+      "eshelbyUnloadingPct": 65.2,
+      "lamMinElastic": 0.03623,
+      "lamMinPreDrop": 0.02528,
+      "aucGlobalStress": 0.6723,
+      "aucGlobalStressSE": 0.0723,
+      "aucForceChainBackbone": 0.465,
+      "aucForceChainBackboneSE": 0.0864,
+      "aucUnsignedCluster": 0.5243,
+      "aucUnsignedClusterSE": 0.0672,
+      "aucHessianMinEig": 0.7292,
+      "aucHessianMinEigSE": 0.0564
+    }
+  },
+  "rung1": {
+    "motor": {
+      "sigmaEdge": 2.688759221777,
+      "sigmaCycle": 2.688759221777,
+      "diff": 8.881784197001252e-16,
+      "sigmaMacro": 2.466636,
+      "hiddenCycleAnomaly": 0.222123
+    },
+    "discreteTUR": [
+      {
+        "p": 0.55,
+        "Q_exact": 1.9866,
+        "pvbBound": 1.98,
+        "violatesClassical2": true
+      },
+      {
+        "p": 0.75,
+        "Q_exact": 1.6479,
+        "pvbBound": 1.5007,
+        "violatesClassical2": true
+      },
+      {
+        "p": 0.9,
+        "Q_exact": 0.9888,
+        "pvbBound": 0.7325,
+        "violatesClassical2": true
+      },
+      {
+        "p": 0.98,
+        "Q_exact": 0.3178,
+        "pvbBound": 0.1825,
+        "violatesClassical2": true
+      }
+    ],
+    "rps": [
+      {
+        "eps": 0,
+        "kl0": 0.166134,
+        "klEnd": 0.166134,
+        "klDrift": 5.440092820663267e-15,
+        "areaRate": 0.01374
+      },
+      {
+        "eps": 0.25,
+        "kl0": 0.166134,
+        "klEnd": 0.006866,
+        "klDrift": 0.15926843049115144,
+        "areaRate": 0.00434
+      },
+      {
+        "eps": -0.25,
+        "kl0": 0.166134,
+        "klEnd": 1.407846,
+        "klDrift": 1.2417116190356008,
+        "areaRate": 0.02529
+      }
+    ]
+  },
+  "bridges": {
+    "bbp": [
+      {
+        "theta": 0.25,
+        "empLam": 2.771,
+        "exactLam": 2.914,
+        "empOv": 0.02,
+        "exactOv": 0
+      },
+      {
+        "theta": 0.55,
+        "empLam": 2.854,
+        "exactLam": 2.914,
+        "empOv": 0.094,
+        "exactOv": 0
+      },
+      {
+        "theta": 0.7,
+        "empLam": 2.924,
+        "exactLam": 2.914,
+        "empOv": 0.166,
+        "exactOv": 0
+      },
+      {
+        "theta": 1.1,
+        "empLam": 3.071,
+        "exactLam": 3.055,
+        "empOv": 0.41,
+        "exactOv": 0.403
+      },
+      {
+        "theta": 1.8,
+        "empLam": 3.573,
+        "exactLam": 3.578,
+        "empOv": 0.663,
+        "exactOv": 0.662
+      },
+      {
+        "theta": 3,
+        "empLam": 4.527,
+        "exactLam": 4.667,
+        "empOv": 0.811,
+        "exactOv": 0.81
+      }
+    ],
+    "physarum": {
+      "sublinearDiffuse": {
+        "mu": 0.7,
+        "activeEdges": 60,
+        "activeNodes": 36,
+        "betti1": 25,
+        "backboneWeightPct": 100
+      },
+      "creaseGenesis": {
+        "mu": 1.6,
+        "activeEdges": 10,
+        "activeNodes": 11,
+        "betti1": 0,
+        "backboneWeightPct": 99.99
+      },
+      "cycleGenesis": {
+        "mu": 1.6,
+        "activeEdges": 20,
+        "activeNodes": 20,
+        "betti1": 1,
+        "backboneWeightPct": 100
+      }
+    },
+    "crypticity": {
+      "goldenMean": {
+        "Cmu": 0.918296,
+        "hmu": 0.666667,
+        "E14": 0.251629,
+        "chi": 0.666667
+      },
+      "evenProcess": {
+        "Cmu": 0.918296,
+        "hmu": 0.666667,
+        "E14": 0.911122,
+        "chi": 0.007174
+      }
+    }
+  },
+  "rung2": {
+    "padic": [
+      {
+        "p": 2,
+        "valid": 24960,
+        "exactIsoscelesPct": 100,
+        "maxUGap": 0
+      },
+      {
+        "p": 3,
+        "valid": 24962,
+        "exactIsoscelesPct": 100,
+        "maxUGap": 0
+      },
+      {
+        "p": 5,
+        "valid": 24961,
+        "exactIsoscelesPct": 100,
+        "maxUGap": 0
+      }
+    ],
+    "spinGlass": {
+      "mattis": {
+        "realizations": 12,
+        "frustPct": 0,
+        "valleyPairs": 1,
+        "lowT": {
+          "parisiTailPct": 0,
+          "uGap": 0
+        },
+        "highT": {
+          "parisiTailPct": 59,
+          "uGap": 0.4181
+        }
+      },
+      "sk": {
+        "realizations": 12,
+        "frustPct": 50.7,
+        "valleyPairs": 13.25,
+        "lowT": {
+          "parisiTailPct": 39.8,
+          "uGap": 0.4379
+        },
+        "highT": {
+          "parisiTailPct": 49,
+          "uGap": 0.1212
+        }
+      }
+    },
+    "satSweep": [
+      {
+        "alpha": 1.5,
+        "satPct": 100,
+        "avgSols": 2884.8,
+        "avgClusters": 1.08,
+        "shatteredPct": 8,
+        "frozenPct": 2.4
+      },
+      {
+        "alpha": 2.5,
+        "satPct": 100,
+        "avgSols": 267.2,
+        "avgClusters": 3.12,
+        "shatteredPct": 84,
+        "frozenPct": 43.4
+      },
+      {
+        "alpha": 3.2,
+        "satPct": 100,
+        "avgSols": 70.8,
+        "avgClusters": 3.24,
+        "shatteredPct": 88,
+        "frozenPct": 66.2
+      },
+      {
+        "alpha": 3.8,
+        "satPct": 92,
+        "avgSols": 20.3,
+        "avgClusters": 3.13,
+        "shatteredPct": 82.6,
+        "frozenPct": 81.5
+      },
+      {
+        "alpha": 4.2,
+        "satPct": 76,
+        "avgSols": 10.3,
+        "avgClusters": 1.63,
+        "shatteredPct": 42.1,
+        "frozenPct": 84.4
+      },
+      {
+        "alpha": 5,
+        "satPct": 32,
+        "avgSols": 3.3,
+        "avgClusters": 1.5,
+        "shatteredPct": 37.5,
+        "frozenPct": 93
+      }
+    ]
+  },
+  "rung34": {
+    "berry": [
+      {
+        "thDeg": 30,
+        "berry": -0.420893,
+        "exactHalfOmega": -0.420894,
+        "err": 5.594212502679774e-7
+      },
+      {
+        "thDeg": 60,
+        "berry": -1.570795,
+        "exactHalfOmega": -1.570796,
+        "err": 9.689467432849597e-7
+      },
+      {
+        "thDeg": 90,
+        "berry": -3.141593,
+        "exactHalfOmega": -3.141593,
+        "err": 8.881784197001252e-16
+      }
+    ],
+    "CmuClassic": 0.918296,
+    "CqGoldenMeanPure": 0.550048,
+    "compressionPct": 40.1,
+    "pCritBell": 0.292893,
+    "decoherenceSweep": [
+      {
+        "pDec": 0,
+        "Cq_GoldenMean": 0.550048,
+        "Cq_Even": 0.918296,
+        "chshS": 2.828427
+      },
+      {
+        "pDec": 0.1,
+        "Cq_GoldenMean": 0.626629,
+        "Cq_Even": 0.918296,
+        "chshS": 2.545584
+      },
+      {
+        "pDec": 0.2,
+        "Cq_GoldenMean": 0.692035,
+        "Cq_Even": 0.918296,
+        "chshS": 2.262742
+      },
+      {
+        "pDec": 0.2929,
+        "Cq_GoldenMean": 0.744008,
+        "Cq_Even": 0.918296,
+        "chshS": 2
+      },
+      {
+        "pDec": 0.45,
+        "Cq_GoldenMean": 0.814797,
+        "Cq_Even": 0.918296,
+        "chshS": 1.555635
+      },
+      {
+        "pDec": 0.65,
+        "Cq_GoldenMean": 0.877042,
+        "Cq_Even": 0.918296,
+        "chshS": 0.989949
+      },
+      {
+        "pDec": 0.85,
+        "Cq_GoldenMean": 0.910782,
+        "Cq_Even": 0.918296,
+        "chshS": 0.424264
+      },
+      {
+        "pDec": 1,
+        "Cq_GoldenMean": 0.918296,
+        "Cq_Even": 0.918296,
+        "chshS": 0
+      }
+    ],
+    "su2CommutatorNorm": 1.414214
+  }
+}

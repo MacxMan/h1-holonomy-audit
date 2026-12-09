@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 495" width="940" height="495" font-family="Helvetica, Arial, sans-serif">
+  <rect width="940" height="495" fill="#ffffff"/>
+  <text x="470" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Figure 1: The Five-Rung H₁-Holonomy Architecture &amp; Collapse Dials</text>
+  <text x="470" y="49" text-anchor="middle" font-size="11" fill="#475569">Unifying Non-Smooth Origami, Non-Reciprocal Curl, Ultrametric Shattering, and Quantum Interference Under Loop Holonomy</text>
+  
+    <rect x="34" y="78" width="648" height="62" rx="6" fill="#eef4fb" stroke="#1e3a5f" stroke-width="1.6"/>
+    <rect x="34" y="78" width="78" height="62" rx="6" fill="#1e3a5f"/>
+    <text x="73" y="105" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">RUNG 4</text>
+    <text x="73" y="122" text-anchor="middle" font-size="9.5" fill="#e2e8f0">H₁ Switch</text>
+    <text x="126" y="101" font-size="12.5" font-weight="700" fill="#1e3a5f">SU(2) Non-Abelian</text>
+    <text x="126" y="119" font-size="10.5" fill="#1f2937">Loop-Order Braiding & 720° Double Cover</text>
+    <text x="126" y="133" font-size="9.5" font-family="monospace" fill="#4b5563">||[Ux, Uy]|| = √2 = 1.414</text>
+    <line x1="682" y1="109" x2="720" y2="109" stroke="#1e3a5f" stroke-width="1.4" stroke-dasharray="3,2"/>
+    <rect x="720" y="89" width="186" height="40" rx="5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+    <text x="813" y="106" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">COLLAPSE DIAL ↓</text>
+    <text x="813" y="121" text-anchor="middle" font-size="9.5" fill="#0f172a">Abelian Projection</text>
+    <rect x="34" y="154" width="648" height="62" rx="6" fill="#f0f7fc" stroke="#2b5b84" stroke-width="1.6"/>
+    <rect x="34" y="154" width="78" height="62" rx="6" fill="#2b5b84"/>
+    <text x="73" y="181" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">RUNG 3</text>
+    <text x="73" y="198" text-anchor="middle" font-size="9.5" fill="#e2e8f0">H₁ Switch</text>
+    <text x="126" y="177" font-size="12.5" font-weight="700" fill="#2b5b84">U(1) Complex Phase</text>
+    <text x="126" y="195" font-size="10.5" fill="#1f2937">Berry (−Ω/2), q-Machine (−40.1%), Bell Obstruction</text>
+    <text x="126" y="209" font-size="9.5" font-family="monospace" fill="#4b5563">|S| = 2√2, Cq = 0.550 < Cμ</text>
+    <line x1="682" y1="185" x2="720" y2="185" stroke="#2b5b84" stroke-width="1.4" stroke-dasharray="3,2"/>
+    <rect x="720" y="165" width="186" height="40" rx="5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+    <text x="813" y="182" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">COLLAPSE DIAL ↓</text>
+    <text x="813" y="197" text-anchor="middle" font-size="9.5" fill="#0f172a">Decoherence p ≥ 0.293</text>
+    <rect x="34" y="230" width="648" height="62" rx="6" fill="#fdf5eb" stroke="#7c3f00" stroke-width="1.6"/>
+    <rect x="34" y="230" width="78" height="62" rx="6" fill="#7c3f00"/>
+    <text x="73" y="257" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">RUNG 2</text>
+    <text x="73" y="274" text-anchor="middle" font-size="9.5" fill="#e2e8f0">H₁ Switch</text>
+    <text x="126" y="253" font-size="12.5" font-weight="700" fill="#7c3f00">Z₂ Sign Frustration</text>
+    <text x="126" y="271" font-size="10.5" fill="#1f2937">Non-Archimedean Ultrametric Shattered Tree</text>
+    <text x="126" y="285" font-size="9.5" font-family="monospace" fill="#4b5563">Q_p: 100% Isosceles; 3-SAT 88% Shattered</text>
+    <line x1="682" y1="261" x2="720" y2="261" stroke="#7c3f00" stroke-width="1.4" stroke-dasharray="3,2"/>
+    <rect x="720" y="241" width="186" height="40" rx="5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+    <text x="813" y="258" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">COLLAPSE DIAL ↓</text>
+    <text x="813" y="273" text-anchor="middle" font-size="9.5" fill="#0f172a">T > Tc or Φ(C) = +1</text>
+    <rect x="34" y="306" width="648" height="62" rx="6" fill="#fcf0f2" stroke="#8b2635" stroke-width="1.6"/>
+    <rect x="34" y="306" width="78" height="62" rx="6" fill="#8b2635"/>
+    <text x="73" y="333" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">RUNG 1</text>
+    <text x="73" y="350" text-anchor="middle" font-size="9.5" fill="#e2e8f0">H₁ Switch</text>
+    <text x="126" y="329" font-size="12.5" font-weight="700" fill="#8b2635">R₊ Scaling / Curl</text>
+    <text x="126" y="347" font-size="10.5" fill="#1f2937">Open Multi-Sheeted Riemann Helicoid</text>
+    <text x="126" y="361" font-size="9.5" font-family="monospace" fill="#4b5563">σ = Σ Jc·Ac (8.9e-16); TUR ≥ 2</text>
+    <line x1="682" y1="337" x2="720" y2="337" stroke="#8b2635" stroke-width="1.4" stroke-dasharray="3,2"/>
+    <rect x="720" y="317" width="186" height="40" rx="5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+    <text x="813" y="334" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">COLLAPSE DIAL ↓</text>
+    <text x="813" y="349" text-anchor="middle" font-size="9.5" fill="#0f172a">Non-Reciprocal Curl γ → 0</text>
+    <rect x="34" y="382" width="648" height="62" rx="6" fill="#edf8f2" stroke="#1b5e3c" stroke-width="1.6"/>
+    <rect x="34" y="382" width="78" height="62" rx="6" fill="#1b5e3c"/>
+    <text x="73" y="409" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">RUNG 0</text>
+    <text x="73" y="426" text-anchor="middle" font-size="9.5" fill="#e2e8f0">H₁ Switch</text>
+    <text x="126" y="405" font-size="12.5" font-weight="700" fill="#1b5e3c">{1} Trivial Holonomy</text>
+    <text x="126" y="423" font-size="10.5" fill="#1f2937">Piecewise-Flat Origami & Closed Maxwell Dual</text>
+    <text x="126" y="437" font-size="9.5" font-family="monospace" fill="#4b5563">2D Pincer r=0.978, up to 133.4× LOD; ∫det H = 12</text>
+    <line x1="682" y1="413" x2="720" y2="413" stroke="#1b5e3c" stroke-width="1.4" stroke-dasharray="3,2"/>
+    <rect x="720" y="393" width="186" height="40" rx="5" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+    <text x="813" y="410" text-anchor="middle" font-size="9.5" font-weight="700" fill="#475569">COLLAPSE DIAL ↓</text>
+    <text x="813" y="425" text-anchor="middle" font-size="9.5" fill="#0f172a">Maslov T ↑ or μ < 1 → Smooth</text>
+  <rect x="34" y="458" width="872" height="26" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="470" y="475" text-anchor="middle" font-size="10" fill="#334155"><tspan font-weight="700">Outer Wall (Outside Static Holonomy):</tspan> Active Adversarial / Goodhart Co-Evolution — Topology rewrites faster than map converges</text>
+</svg>

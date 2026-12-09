@@ -1,0 +1,240 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{microtype}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black
+}
+
+\newtheorem{principle}{Architectural Principle}
+\newtheorem{observation}{Verified Observation}
+
+\title{\textbf{The $H_1$-Holonomy Ladder and the Two-Track Discovery Engine:\\
+A Unified Zero-Assumption Framework for Non-Smooth, Non-Reciprocal,\\
+Frustrated, and Quantum-Contextual Regimes}}
+
+\author{macxman}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+When complex systems violate classical smoothness, reciprocity, or ergodicity, standard reduction tools fail not because truth-checking is weak, but because the governing \emph{mathematical representation} is mismatched to the domain. We present a zero-assumption computational study and unifying architecture organizing non-smooth dynamical, statistical, combinatorial, and quantum systems onto a single five-rung \textbf{$H_1$-Holonomy Ladder} indexed by loop holonomy over closed cycles: trivial $\{1\}$ (piecewise-flat origami and closed Maxwell--Legendre duals), real scaling $\mathbb{R}_+$ (open Riemann helicoids and non-equilibrium cycle flux), binary sign $\mathbb{Z}_2 = \{\pm 1\}$ (non-Archimedean ultrametric trees, spin-glass valleys, and 3-SAT shattering), complex phase $U(1)$ (Berry holonomy, quantum $q$-machine compression below classical crypticity, and Bell gluing obstructions), and non-Abelian $SU(2)$ (non-commuting loop braiding). We lead with our strongest concrete scaling and stress benchmark: evaluating our sparse, single-pass \textbf{2D Pincer Bootstrap Adaptive-LOD Force-Web} and \textbf{Helmholtz-Split Directed Web} on $L \times L$ stick-slip lattices ($L \in \{16, 24, 32, 48\}$) against five non-strawman domain baselines—including local trigger-patch stress, 6-hop graph Neumann stress propagators, and oracle-tuned static force-chain percolation—inspecting up to \textbf{$133.4\times$} fewer cells per onset than full-grid $O(N)$ diagnostics ($0.75\%$ of cells visited) and cutting unexplained variance by $3.1\times$--$4.4\times$ over oracle static percolation ($r = 0.978$, $\text{AUC} = 0.984$ symmetric; $r = 0.956$, $\text{AUC} = 0.975$ under $\gamma = 0.45$ vortex curl). Crucially, we then test transfer onto a \textbf{real off-lattice 2D bidisperse soft-disk AQS DEM granular shear simulator} ($N=64, \phi=0.90$, FIRE relaxation, $15$ plastic drops) and record an explicit \texttt{FALSIFIED\_BOUNDARY}: unsigned contact clusters crack off-lattice ($\text{AUC} = 0.524 \pm 0.067$) because real elastic rearrangements radiate signed Eshelby quadrupolar fields ($65.2\%$ of grains unload negatively), whereas the exact mechanical stability factor—smallest Hessian eigenvalue $\lambda_{\min}(H)$—survives ($\text{AUC} = 0.729 \pm 0.056$). Finally, we document the runnable \textbf{Two-Track Discovery Engine} that enforced these compiled \texttt{FALSIFIED\_BOUNDARY} audits while rejecting elastic cranks ($0.0000$) and epicycle bloat ($0.0490$). All experiments, baselines, tables, and figures regenerate deterministically in under nine seconds via \texttt{node paper/reproduce\_all.mjs}.
+\end{abstract}
+
+\section{Introduction: From Truth-Checking to Representation Discovery}
+Classical applied mathematics achieves extraordinary efficiency inside smooth, reciprocal, positive-real, Euclidean regimes where Fenichel slow manifolds~\cite{Fenichel1979}, gradient potentials, and mean-field averages apply. Outside that island, distinct communities have independently encountered sharp breakdowns: gapless stick-slip avalanches~\cite{Olami1992}, origami snapback multistability~\cite{Waitukaitis2015}, non-reciprocal phase transitions~\cite{Fruchart2021}, thermodynamic uncertainty bounds~\cite{Barato2015,Proesmans2017}, high-dimensional spectral detection walls~\cite{Baik2005}, causal crypticity~\cite{Crutchfield2009}, spin-glass ultrametricity and constraint-satisfaction shattering~\cite{Parisi1983,Krzakala2007,Achlioptas2008}, and quantum memory compression and sheaf-theoretic contextuality~\cite{Gu2012,Berry1984,Clauser1969,Abramsky2011}.
+
+Two linked obstacles hinder progress across these frontiers:
+\begin{enumerate}
+  \item \textbf{Fragmented Representations:} Practitioners routinely fixate on a single representation (e.g., smooth differential calculus or naive mean-field coarse-graining) long past the domain boundary where it loses predictive power.
+  \item \textbf{Premature Extinction of Deep Shifts:} A genuinely new representation pays a large upfront conceptual scaffold cost and appears strictly uglier than incremental tweaks on any single isolated problem ($K = 1$). Both naive early verification gates and single-problem minimum description length (MDL)~\cite{Rissanen1978} kill deep shifts while admitting only local parameter perturbations.
+\end{enumerate}
+
+This paper presents two coupled, fully reproducible artifacts, ordered from concrete computational physics up to the overarching architecture and audit engine:
+\begin{itemize}
+  \item \textbf{Concrete Scaling Benchmarks \& Explicit Falsification (Section~\ref{sec:rung0}):} We benchmark sparse 2D Pincer Adaptive-LOD and Helmholtz-Split Directed Force-Webs against five non-strawman baselines across symmetric and non-reciprocal stick-slip lattices, then stress-test transfer onto off-lattice 2D soft-disk AQS DEM granular shear—documenting exactly where unsigned lattice webs fail under signed Eshelby unloading and where the dynamical Hessian $\lambda_{\min}(H)$ survives.
+  \item \textbf{A Unifying Architecture (Sections~\ref{sec:rung1}--\ref{sec:rung34}):} Building on discrete graph Hodge theory and cellular sheaf cohomology~\cite{Lim2020,Hansen2019,Abramsky2011}, we show across seven domains that loop holonomy over closed cycles $H_1$—paired with explicit continuous \emph{collapse dials} (Maslov temperature $T$~\cite{Litvinov2007}, network plasticity $\mu$, thermal melting $T_c$, and quantum decoherence $p_{\text{dec}}$)—organizes piecewise-flat origami, non-reciprocal curl, ultrametric shattering, and quantum interference into one five-rung hierarchy (Figure~\ref{fig:ladder}).
+  \item \textbf{Audit Methodology (Section~\ref{sec:engine}):} We formalize the runnable \textbf{Two-Track Discovery Engine} that governs candidate promotion via multi-domain amortization, structured anomalies, and mandatory compiled \texttt{FALSIFIED\_BOUNDARY} receipts.
+\end{itemize}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_holonomy_ladder.pdf}
+  \caption{The Five-Rung $H_1$-Holonomy Architecture and its continuous collapse dials. Moving upward enriches the algebraic group carried around closed cycles $H_1$; dialing up smoothing, decoherence, or thermal noise collapses each rung cleanly back down. Active adversarial/Goodhart co-evolution marks the explicit outer wall where topology rewrites faster than any static holonomy map converges.}
+  \label{fig:ladder}
+\end{figure}
+
+\section{Rung 0 ($\{1\}$ Trivial Holonomy): Origami--Maxwell Stratification, 2D Pincer Adaptive LOD, and DEM Stress Audit}
+\label{sec:rung0}
+
+\subsection{Purely Geometric Snapback, 2D Curvature Stratification, and 3D Gauss--Bonnet}
+When loop holonomy is trivial and smoothing vanishes ($T \to 0^+$), non-smooth dynamics organize onto flat relative planes stitched by 1D creases:
+\begin{itemize}
+  \item \textbf{Trigonometric Snapback from Linear Springs:} On a rigid flat-foldable degree-4 vertex with sector angles $(45^\circ, 50^\circ, 135^\circ, 130^\circ)$~\cite{Waitukaitis2015}, exact $SO(3)$ rotation closure $R_x(\rho_0)R_z(\alpha_0)\cdots R_z(\alpha_3) = I_3$ holds on Branch~2 ($\rho_2 = -\rho_0$, $\rho_3 = +\rho_1$) with half-angle multiplier $k_2 = \sin\frac{\alpha_0+\alpha_1}{2}/\sin\frac{\alpha_0-\alpha_1}{2} = -16.902515$. Equipping the creases with \emph{strictly linear Hookean springs} ($K_0 = 1.0, \bar{\rho}_0 = 1.65$; $K_1 = 0.18, \bar{\rho}_1 = 2.45$) generates a purely geometric double well ($\theta \in \{-5.92^\circ, +87.60^\circ\}$, saddle $+22.91^\circ$, 3D closure error $\le 4.08 \times 10^{-16}$) and a violent spinodal snapback at $\theta_{\text{spin}} = +2.254^\circ$ ($\tau_{\text{snap}} = 13.72677$), jumping $\Delta\theta = 174.88^\circ$ (landing closure error $3.86 \times 10^{-16}$) and releasing $\Delta E_{\text{snap}} = 38.51262$.
+  \item \textbf{2D Maslov Curvature Stratification \& Maxwell Reciprocity:} Smoothing a 5-plane 2D hip-roof origami surface via Maslov dequantization~\cite{Litvinov2007}, $F_T(x, y) = -T \ln\sum_{k=0}^4 e^{-e_k(x,y)/T}$ ($e_0 = 0$, $e_{1,2} = \pm 2x + 1$, $e_{3,4} = \pm 3y + 1.5$), conserves total integrated Monge--Amp\`ere Gaussian curvature identically at $\iint \det(H(-F_T))\,dA = \mathbf{12.0000}$—matching the exact area of its 2D Legendre--Maxwell reciprocal diamond~\cite{Maxwell1864} (four $90^\circ$-orthogonal closed dual triangles of area $3.0000$). At $T = 0.04$, curvature stratifies strictly by dimension: 2D faces become flat ($\det H = 6.47 \times 10^{-23}$), 1D creases absorb mean curvature ($\operatorname{tr} H = 25.00$) while remaining Gaussian-flat ($\det H = 2.91 \times 10^{-13}$), and \textbf{$99.89\%$} of all Gaussian curvature packs into the four 0D vertices $(\pm 0.5, \pm 0.5)$.
+  \item \textbf{3D Spherical Gauss--Bonnet:} For a 4-panel square pyramid of apex height $h \in \{0.0, 0.7, 2.0\}$, the primal angle defect $\delta(h) = 2\pi - 4\arccos\!\big(h^2/(2+h^2)\big)$ matches the dual Gauss-map spherical polygon area ($0.00000000$, $0.79231964$, $2.91891062$) to $1.78 \times 10^{-15}$.
+\end{itemize}
+
+\subsection{Scaled 2D Pincer Bootstrap Adaptive-LOD Force-Web and Non-Reciprocal Curl Breakdown}
+On $L \times L$ dissipative 2D Olami--Feder--Christensen stick-slip lattices ($\alpha_0 = 0.22$, $u_c = 1.0$)~\cite{Olami1992}, inter-snap drift evolves linearly on an exact flat relative plane with exact timing invariant $\mu_{\min} = \min_i(u_c - u_i)$. To predict avalanche size $S$ at snap onset, we compare smooth spatial averaging ($\bar{u}$), naive 1D-style single-neighbor arming ($u \ge 1 - \alpha_0$), and our sparse \textbf{2D Pincer Bootstrap Force-Web}, which propagates a frontier queue only over active adjacent cells and recruits any site satisfying $u_i + k_{\text{hits}}\alpha_0 \ge 1$ (capturing 2D multi-neighbor pincer firing).
+
+\begin{table}[h]
+\centering
+\caption{Finite-Size Scaling of the 2D Pincer Bootstrap Adaptive-LOD Force-Web ($\gamma = 0$, open boundaries, $\alpha_0 = 0.22$).}
+\label{tab:scaling2d}
+\small
+\begin{tabular}{@{}ccccccccc@{}}
+\toprule
+Grid $L$ ($N$) & $S_{\max}$ & $r_{\text{mean}}$ & $r_{\text{1-hit}}$ & $\mathbf{r_{\text{pincer}}}$ & Mean Recall & 1-Hit Recall & \textbf{Pincer Recall} & \textbf{LOD Cells (Speedup)} \\
+\midrule
+$16$ ($256$)   & 124 & $0.1957$ & $0.9350$ & $\mathbf{0.9720}$ & $0.00\%$ & $51.63\%$ & $\mathbf{82.93\%}$ & $4.92\%$ ($\mathbf{20.3\times}$) \\
+$24$ ($576$)   & 234 & $0.1991$ & $0.9315$ & $\mathbf{0.9758}$ & $0.00\%$ & $59.60\%$ & $\mathbf{89.39\%}$ & $2.57\%$ ($\mathbf{38.9\times}$) \\
+$32$ ($1024$)  & 456 & $0.1360$ & $0.9295$ & $\mathbf{0.9758}$ & $0.00\%$ & $55.15\%$ & $\mathbf{89.51\%}$ & $1.55\%$ ($\mathbf{64.7\times}$) \\
+$48$ ($2304$)  & 582 & $0.1036$ & $0.9190$ & $\mathbf{0.9753}$ & $0.00\%$ & $54.74\%$ & $\mathbf{88.42\%}$ & $0.75\%$ ($\mathbf{133.4\times}$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:scaling2d} and Figure~\ref{fig:scaling}(A) establish two clean scaling laws: (i) smooth mean-field averaging degrades monotonically with $L$ ($r: 0.196 \to 0.104$, $0.00\%$ mega-snap recall at $S \ge 32$), whereas the 2D Pincer Web remains scale-invariant ($r \approx 0.975$, $88.4\%$--$89.5\%$ recall); and (ii) Adaptive LOD locality scales strongly with system area, visiting only \textbf{$0.75\%$} of cells at $L = 48$—a \textbf{$133.4\times$} cell-inspection reduction relative to full-grid $O(N)$ diagnostics such as global mean-field or dense spectral scans. Explicitly, this ratio $N / \langle N_{\text{visited}}\rangle$ measures diagnostic sparsity against $O(N)$ grid scans (not wall-clock speedup over an event-driven sparse avalanche queue, which likewise visits only active sites), and both the symmetric and Helmholtz-Split directed webs operate as single-pass bootstrap-percolation approximations of the OFC toppling rule (recruiting each site at most once and neglecting overshoot and multi-refirings).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig2_2d_pincer_curl_scaling.pdf}
+  \caption{(A) Finite-size scaling ($L = 16, 24, 32, 48$) of Adaptive LOD speedup and mega-snap recall ($S \ge 32$). (B) Continuous non-reciprocal vortex-curl sweep ($\gamma \in [0, 0.60]$ at $L = 32$): symmetric force-web correlation cracks monotonically from $0.971$ down to $0.674$, while the Helmholtz-Split Directed Web holds $r \ge 0.947$.}
+  \label{fig:scaling}
+\end{figure}
+
+Injecting non-reciprocal vortex curl $w_{i\to j} = \alpha_0(1 + \gamma\,\hat{\mathbf{e}}_{ij}\cdot\hat{\mathbf{t}}_{\text{vortex}})$~\cite{Fruchart2021} exposes the exact seam into Rung~1 (Table~\ref{tab:curl}, Figure~\ref{fig:scaling}(B)): the closed Maxwell reciprocal polygon~\cite{Maxwell1864} tears open linearly ($|\sum\mathbf{f}^*| = 0.00000 \to 0.23796$ at $\gamma = 0.50$), maximum avalanches expand $2.65\times$ ($296 \to 784$), permanent circulating angular flux climbs to $+59.03/\text{event}$, and symmetric force-web prediction cracks from $r = 0.9713$ to $0.6735$ (recall collapsing to $24.44\%$). Splitting transfer into symmetric gradient plus antisymmetric curl via discrete graph Helmholtz--Hodge decomposition~\cite{Lim2020} (\textbf{Helmholtz-Split Directed Force-Web}) restores $r = 0.9472$ even at $\gamma = 0.60$.
+
+\begin{table}[h]
+\centering
+\caption{Continuous Non-Reciprocal Vortex-Curl Sweep ($L = 32$, $N = 1{,}024$, $7{,}000$ steady-state events per $\gamma$).}
+\label{tab:curl}
+\small
+\begin{tabular}{@{}ccccccc@{}}
+\toprule
+Curl $\gamma$ & Max $S$ & Angular Flux / Event & $r_{\text{mean}}$ & $r_{\text{sym-web}}$ (Recall) & $\mathbf{r_{\text{Helmholtz-dir}}}$ & LOD Speedup \\
+\midrule
+$0.00$ & 296 & $0.00$  & $0.1628$ & $0.9713$ ($85.60\%$) & $\mathbf{0.9713}$ & $64.3\times$ \\
+$0.15$ & 520 & $11.25$ & $0.1264$ & $0.9064$ ($77.31\%$) & $\mathbf{0.9662}$ & $56.0\times$ \\
+$0.30$ & 651 & $25.34$ & $0.1125$ & $0.8396$ ($59.32\%$) & $\mathbf{0.9577}$ & $68.7\times$ \\
+$0.45$ & 711 & $40.17$ & $0.0964$ & $0.7774$ ($43.43\%$) & $\mathbf{0.9517}$ & $85.9\times$ \\
+$0.60$ & 784 & $59.03$ & $0.0752$ & $0.6735$ ($24.44\%$) & $\mathbf{0.9472}$ & $94.2\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Peer-Review Stress Audit: Non-Strawman Baselines and Off-Lattice 2D DEM Granular Shear}
+To guard against both strawman benchmarking and over-claiming from cellular automata to real continuum granular matter, we conduct two direct adversarial audits:
+
+\paragraph{1. Head-to-Head Against Five Non-Strawman Domain Baselines.}
+On $L = 32$ ($4{,}500$ steady-state events each at $\gamma = 0.00$ and $\gamma = 0.45$), Table~\ref{tab:baselines} benchmarks our Pincer and Helmholtz-Split webs against global mean field, upper-tail critical density ($u > 0.85$), a local $7 \times 7$ trigger stress patch, 6-hop Graph-Spectral Neumann linear stress propagators (both symmetric and directed), and \emph{oracle-tuned} static force-chain percolation (choosing the single best threshold $\theta^* \in \{0.60, \dots, 0.82\}$ post-hoc). Even against oracle-tuned static percolation, our pincer web cuts unexplained variance ($1 - r^2$) by $3.1\times$ symmetrically ($13.3\% \to 4.4\%$) and by $4.4\times$ under non-reciprocal curl ($40.2\% \to 8.7\%$).
+
+\begin{table}[h]
+\centering
+\caption{Non-Strawman Baseline Showdown ($L = 32$, $4{,}500$ steady-state events; Mega-Snap ROC-AUC at $S \ge 32$).}
+\label{tab:baselines}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Predictor & \multicolumn{2}{c}{Symmetric ($\gamma = 0.00$)} & \multicolumn{2}{c}{Vortex Curl ($\gamma = 0.45$)} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+ & $r(\log S)$ & ROC-AUC & $r(\log S)$ & ROC-AUC \\
+\midrule
+Global Mean Field $\bar{u}$ & $0.1475$ & $0.6626$ & $0.0729$ & $0.5950$ \\
+Global Upper-Tail Density ($u > 0.85$) & $0.1384$ & $0.6617$ & $0.0949$ & $0.6256$ \\
+Local $7 \times 7$ Trigger Patch Mean & $0.4243$ & $0.8453$ & $0.2990$ & $0.7658$ \\
+Graph Neumann Propagator (6-hop, Sym) & $0.6575$ & $0.8554$ & $0.6759$ & $0.8660$ \\
+Graph Neumann Propagator (6-hop, Dir) & $0.6575$ & $0.8554$ & $0.7172$ & $0.8949$ \\
+Oracle Static Force-Chain Percolation ($\theta^* = 0.78 / 0.70$) & $0.9313$ & $0.9458$ & $0.7736$ & $0.9262$ \\
+\midrule
+2D Pincer Bootstrap Web (Ours, Sym) & $\mathbf{0.9778}$ & $\mathbf{0.9842}$ & $0.7812$ & $0.8977$ \\
+\textbf{Helmholtz-Split Directed Pincer Web (Ours)} & $\mathbf{0.9778}$ & $\mathbf{0.9842}$ & $\mathbf{0.9557}$ & $\mathbf{0.9754}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{2. Off-Lattice 2D Bidisperse Soft-Disk AQS DEM Granular Shear (\texttt{FALSIFIED\_BOUNDARY}).}
+To test whether lattice-style unsigned contact clusters transfer directly to off-lattice granular jamming, we simulate a bidisperse $50/50$ soft-disk packing ($N = 64$, radius ratio $1:1.4$, packing fraction $\phi = 0.90 > \phi_J$, initial coordination $z = 4.88$)~\cite{OHern2003} under Lees--Edwards athermal quasi-static (AQS) simple shear ($\Delta\gamma = 0.0025$, $240$ steady-state steps following $10\%$ transient)~\cite{Maloney2006} with FIRE relaxation to $\max_i|\mathbf{F}_i| < 10^{-7}$~\cite{Bitzek2006}. Across the $15$ real plastic stress-drop avalanches ($\Delta\sigma_{xy} < -5 \times 10^{-4}$), we obtain a clean falsification and a clear survival (with $2{,}000$-resample bootstrap standard errors reported alongside each AUC):
+\begin{itemize}
+  \item \textbf{\texttt{FALSIFIED\_BOUNDARY} (Eshelby Quadrupolar Unloading Cracks Unsigned Contact Clusters):} Both standard static granular force-chain backbone fraction~\cite{Majmudar2005,Papadopoulos2018} ($f > 1.5\langle f\rangle$, $\text{AUC} = 0.4650 \pm 0.0864$) and lattice-style unsigned contact clusters ($\text{AUC} = 0.5243 \pm 0.0672$) fail to predict imminent off-lattice plastic drops. Direct per-grain stress measurement exposes why: during plastic rearrangements, \textbf{$65.2\%$} of surrounding grains experience \emph{negative} shear-stress unloading while $34.8\%$ load positively—reflecting the signed long-range Eshelby quadrupolar propagator ($\sim\cos(4\theta)/r^2$)~\cite{Eshelby1957,Maloney2006}. Within our Holonomy Ladder, off-lattice elastic plasticity therefore belongs to \textbf{Rung~2 (signed $\mathbb{Z}_2$ frustrated coupling)}, not unsigned Rung~0 lattice transfer.
+  \item \textbf{What Survives Off-Lattice (Exact Mechanical Stability Factor):} Consistent with community benchmarks comparing structural vs.\ vibrational indicators of amorphous plasticity~\cite{Richard2020}, the smallest non-trivial eigenvalue $\lambda_{\min}(H)$ of the exact $2N \times 2N$ off-lattice dynamical Hessian drops from $0.03623$ on elastic steps to $0.02528$ immediately prior to plastic stress drops, achieving \textbf{$\text{AUC} = 0.7292 \pm 0.0564$}—outperforming global Cauchy shear stress ($\text{AUC} = 0.6723 \pm 0.0723$), static force-chain backbones ($0.4650 \pm 0.0864$), and unsigned contact clusters ($0.5243 \pm 0.0672$).
+\end{itemize}
+\noindent\emph{Statistical scope caveat:} Because this proof-of-concept audit evaluates $15$ plastic drops at $N = 64$ (yielding finite-sample bootstrap uncertainties of $\pm 0.06$--$0.09$ AUC), scaling to larger $N \ge 256$--$1024$ AQS ensembles and benchmarking a dedicated signed Eshelby-aware Rung~2 predictor is left for follow-up work.
+
+\section{Rung 1 ($\mathbb{R}_+$ Curl) and the Three Recursive Structural Bridges}
+\label{sec:rung1}
+Once non-reciprocal curl tears open scalar potentials, the representation lifts from 0-form roofs to \textbf{1-Cycle Homology ($H_1$) and Flux 2-Forms} ($\sigma = \sum_{C \in H_1} J_C A_C$):
+\begin{itemize}
+  \item \textbf{Zero-Geometry Molecular Motor (Schnakenberg + Structured Anomaly):} On a 4-state, 2-cycle Markov motor~\cite{Schnakenberg1976}, exact edge entropy production $\sigma_{\text{edge}} = 2.688759221777$ matches cycle pairing $J_A A_A + J_B A_B$ to $8.88 \times 10^{-16}$. Coarse-graining states $\{1, 3\}$ breaks commutativity with a strictly positive \emph{structured hidden-cycle anomaly} $\Delta\sigma = 2.688759 - 2.466636 = +0.222123 > 0$, directly exemplifying Esposito's coarse-graining inequality~\cite{Esposito2012}.
+  \item \textbf{Two Sharp Rung-1 \texttt{FALSIFIED\_BOUNDARY} Audits:} (i) Zero-sum Rock--Paper--Scissors replicator dynamics~\cite{Hofbauer1998} ($\epsilon = 0$) sustain steady signed loop area ($\dot{\mathcal{A}} = +0.01374/t$) while conserving relative entropy to $5.44 \times 10^{-15}$—falsifying ``curl $\implies$ dissipation'' (only \emph{non-symplectic} curl burns entropy); (ii) Synchronized discrete-time biased clocks violate the continuous-time Thermodynamic Uncertainty Relation $\mathcal{Q} \ge 2$~\cite{Barato2015} at every bias ($\mathcal{Q} = 1.9866, 1.6479, 0.9888, 0.3178$ for $p = 0.55, 0.75, 0.90, 0.98$), obeying instead the Proesmans--Van den Broeck discrete bound $2\sigma/(e^\sigma - 1)$ ($1.9800 \to 0.1825$)~\cite{Proesmans2017}.
+\end{itemize}
+
+Three cross-cutting recursive bridges connect Rungs 0--1 to the higher rungs:
+\begin{enumerate}
+  \item \textbf{High-D Discovery Wall (BBP Phase Transition~\cite{Baik2005}):} On $D=80, N=160$ spiked covariance matrices ($\gamma = 0.50$, critical threshold $\theta_c = 0.7071$; Figure~\ref{fig:cross}(A)), a hidden low-D spine remains statistically invisible below $\theta_c$ (empirical overlap $0.020$ at $\theta = 0.25$) and pops cleanly out above $\theta_c$ ($0.410, 0.663, 0.811$ vs.\ exact $0.403, 0.662, 0.810$ at $\theta = 1.1, 1.8, 3.0$). Pooling disjoint observations ($N \uparrow$) lowers $\theta_c = \sqrt{D/N}$, providing a random-matrix mechanism for multi-domain pooling ($K \ge 2$).
+  \item \textbf{Dynamical Genesis of Creases and Cycles (Physarum Plasticity~\cite{Tero2010}):} On an initially flat uniform $6 \times 6$ ($60$-edge) flow grid obeying $\dot{D}_e = \langle |Q_e|^\mu \rangle - D_e$, sublinear plasticity ($\mu = 0.7$, \texttt{FALSIFIED\_BOUNDARY}) leaves all $60/60$ edges diffuse; superlinear plasticity ($\mu = 1.6$) under steady drive spontaneously carves an exact $10$-edge 1D shortest-path crease ($99.99\%$ conductance, $b_1 = 0$, birthing Rung~0), while fluctuating 4-corner drive carves a $20$-edge closed ring ($100.00\%$ conductance, exact $b_1 = 1$, birthing Rung~1).
+  \item \textbf{Macro-Observer Blindness as Crypticity~\cite{Crutchfield2009}:} Exact $2^{14}$-word belief enumeration contrasts the order-1 Golden Mean process ($C_\mu = 0.918296$, $E = 0.251629$, high crypticity $\chi = C_\mu - E = 0.666667$ bits) with the infinite-Markov-order Even process (identical $C_\mu = 0.918296$, $E(14) = 0.911122$, $\chi \to 0$ transparent). Crypticity unifies macro-observer blindness across 2D pincer webs, coarse-grained motor cycles, and pre-formalization representation gaps.
+\end{enumerate}
+
+\section{Rung 2 ($\mathbb{Z}_2$ Frustration): Ultrametric Trees, Spin Glasses, and 3-SAT Shattering}
+\label{sec:rung2}
+Replacing Euclidean geometry with the strong triangle inequality $d(x, z) \le \max(d(x, y), d(y, z))$~\cite{Rammal1986} and reciprocal $\mathbb{Z}_2$ loop frustration $\Phi(C) = \prod_{e\in C}\operatorname{sign}(J_e) = -1$~\cite{Toulouse1977} yields the third fundamental complexity geometry alongside smooth manifolds and flat origami:
+\begin{itemize}
+  \item \textbf{Exact $p$-adic Arithmetic ($\mathbb{Q}_2, \mathbb{Q}_3, \mathbb{Q}_5$):} Across $\approx 24{,}960$ non-degenerate triples per prime, \textbf{$100.00\%$} of triangles are exact max-isosceles ($\max U_{\text{gap}} = 0.00 \times 10^0$).
+  \item \textbf{Quenched $2^{16}$-State Spin-Glass Ensemble ($12$ Realizations $\times$ $65{,}536$ Exact States):} Unfrustrated random-sign Mattis magnets~\cite{Mattis1976} ($0.0\%$ frustrated triangles, \texttt{FALSIFIED\_BOUNDARY}) yield exactly $1.00$ distinct valley pair and $0.0\%$ Parisi overlap tail at $T = 0.25$—proving disorder without $\mathbb{Z}_2$ loop frustration causes zero shattering. Frustrated Sherrington--Kirkpatrick spin glasses~\cite{Sherrington1975} ($50.7\%$ frustrated triangles) shatter into $13.25$ distinct valley pairs ($26.5$ minima) with a $39.8\%$ non-trivial Parisi overlap tail~\cite{Parisi1983}, while exposing strong finite-$N$ ultrametric blur ($U_{\text{gap}} = 0.4379$ at $N = 16$: \texttt{FALSIFIED\_BOUNDARY}, distinguishing asymptotic $N \to \infty$ spin-glass ultrametricity from exact finite-scale $\mathbb{Q}_p$).
+  \item \textbf{Exact $2^{16}$ Random 3-SAT Shattering~\cite{Krzakala2007,Achlioptas2008}:} Figure~\ref{fig:cross}(B) tracks exact Hamming-1 solution components across $\alpha = M/N$: at $\alpha = 1.5$, solutions form a single liquid cluster ($100\%$ SAT, $8.0\%$ shattered, $2.4\%$ frozen); by $\alpha = 3.2$, formulas remain \textbf{$100\%$ SAT} ($70.8$ mean solutions) yet \textbf{$88.0\%$ have shattered} into isolated clusters with \textbf{$66.2\%$ of variables frozen solid} (rising to $84.4\%$ at $\alpha = 4.2$ and $93.0\%$ at $\alpha = 5.0$).
+\end{itemize}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig3_shattering_quantum_bbp.pdf}
+  \caption{Cross-rung phase walls and collapse dials. (A) High-D BBP spine overlap across $\theta$ ($\theta_c = 0.707$). (B) Exact $2^{16}$ 3-SAT shattering and variable freezing across $\alpha = M/N$. (C) Quantum decoherence dial $p_{\text{dec}}$ collapsing CHSH Bell violation at $p^* = 1 - 1/\sqrt{2} = 0.2929$ and lifting Golden Mean $q$-machine memory $C_q$ smoothly back to classical $C_\mu$.}
+  \label{fig:cross}
+\end{figure}
+
+\section{Rungs 3--4 ($U(1)$ and $SU(2)$): Berry Holonomy, Quantum Compression of Crypticity, Bell Obstruction, and Non-Abelian Loops}
+\label{sec:rung34}
+Climbing from discrete $\mathbb{Z}_2 = \{\pm 1\}$ signs to continuous complex phase $U(1)$ and non-Abelian $SU(2)$ reveals our lower rungs as exact slices:
+\begin{itemize}
+  \item \textbf{$U(1)$ Berry Phase Halves the Rung~0 Gauss--Bonnet Solid-Angle Defect and Embeds the Rung~2 $\mathbb{Z}_2$ Sign Flip~\cite{Pancharatnam1956,Berry1984}:} Discrete Pancharatnam loop holonomy ($M = 2{,}000$) around polar caps $\theta \in \{30^\circ, 60^\circ, 90^\circ\}$ equals $-\frac{1}{2}\Omega$ ($-0.420893, -1.570795, -3.141593$, matching exact $-\Omega/2$ to $\le 9.69 \times 10^{-7}$ for $\theta \in \{30^\circ, 60^\circ\}$ and $8.88 \times 10^{-16}$ on the equator). At $\theta = 90^\circ$, $e^{i\gamma} = -1$, embedding Rung~2's $\mathbb{Z}_2$ sign flip directly as the equatorial slice of $U(1)$.
+  \item \textbf{Crypticity Is the Exact Fuel of Quantum Memory Compression~\cite{Gu2012,Mahoney2016}:} Encoding the cryptic Golden Mean process ($\chi = 0.6667$) into overlapping quantum states ($\langle\sigma_A|\sigma_B\rangle = 1/\sqrt{2}$) compresses causal memory from classical $C_\mu = 0.918296$ bits down to $C_q = \mathbf{0.550048}$ bits (\textbf{$-40.10\%$ below the classical causal minimum}). Conversely, the zero-crypticity Even process ($\chi = 0$, \texttt{FALSIFIED\_BOUNDARY}) yields orthogonal states and \textbf{$0.00\%$ quantum advantage} ($C_q = C_\mu = 0.918296$).
+  \item \textbf{CHSH Bell Gluing Obstruction and Decoherence Collapse Dial~\cite{Clauser1969,Abramsky2011}:} Exhaustive enumeration over all $16$ classical assignments bounds the $\mathbb{Z}_2$-frustrated CHSH 4-cycle at $|S_{\text{classic}}| \le 2.000000$, whereas the quantum singlet attains $|S_{\text{quantum}}| = 2\sqrt{2} = 2.828427$ ($+41.42\%$). Sweeping dephasing noise $p_{\text{dec}} \in [0, 1]$ (Figure~\ref{fig:cross}(C)) restores classical gluing at the exact critical wall $p_{\text{crit}} = 1 - 1/\sqrt{2} = \mathbf{0.292893}$ (\texttt{FALSIFIED\_BOUNDARY}) and drives $C_q \to C_\mu$ at $p_{\text{dec}} = 1$.
+  \item \textbf{Rung 4 ($SU(2)$ Non-Abelian Summit~\cite{Wilczek1984}):} For two $90^\circ$ spinor loops $U_x = e^{-i\frac{\pi}{4}\sigma_x}$ and $U_y = e^{-i\frac{\pi}{4}\sigma_y}$, loop order itself becomes an invariant observable with exact commutator norm $\|U_x U_y - U_y U_x\|_F = \sqrt{2} = \mathbf{1.414214}$.
+\end{itemize}
+
+\section{Methodology: The Two-Track Discovery Engine}
+\label{sec:engine}
+The off-lattice DEM falsification in Section~\ref{sec:rung0} and the boundary audits in Sections~\ref{sec:rung1}--\ref{sec:rung34} were enforced by a deterministic audit discipline—our \texttt{TwoTrackDiscoveryEngine}—designed to separate genuine cross-domain representation shifts from both elastic crankery and overengineered bloat before full formalization:
+
+\begin{principle}[Multiplicative Pre-Compiler Triage with Structured Anomalies]
+A candidate representation scaffold incubated in Track~2 is scored across $K$ genuinely disjoint problem domains by the multiplicative triage invariant
+\begin{equation}
+  S_{\text{triage}} = \mathbb{I}[K \ge 2]\, M_{\text{amort}} \cdot \max\!\big(C_{\text{comm}},\; C_{\text{anom}}\big) \cdot \mathbb{I}[B_{\text{fals}} \ge 1]\, O_{\text{spec}},
+\end{equation}
+where $M_{\text{amort}}$ measures amortized compression across disjoint instances, $C_{\text{comm}}$ measures unforced cross-domain commutativity, $C_{\text{anom}}$ captures \emph{structured, quantized, or nonnegative obstruction anomalies} (preventing premature rejection when a commutativity defect encodes real physics, such as Esposito's hidden coarse-grained entropy production~\cite{Esposito2012} or non-zero curl closure defects), and $O_{\text{spec}}$ measures specificity of explicit \texttt{FALSIFIED\_BOUNDARY} failure edges ($B_{\text{fals}} \ge 1$).
+\end{principle}
+
+Every candidate module must clear Track~2 triage ($S_{\text{triage}} \ge 0.40$) and pass deterministic Track~1 executable verification; failure promotes nothing and logs a permanent \texttt{FALSIFIED\_BOUNDARY}. In \texttt{paper/reproduce\_all.mjs}, the rubric terms ($M_{\text{amort}}$, $C_{\text{comm}}$, $C_{\text{anom}}$, $O_{\text{spec}}$) are declared transparently as explicit audit rubric scores paired directly with live compiled \texttt{track1Pass} checks and compiled \texttt{FALSIFIED\_BOUNDARY} receipts (benchmarked alongside two explicit synthetic negative controls). Table~\ref{tab:triage} reports the live execution receipt.
+
+\begin{table}[h]
+\centering
+\caption{Executable Two-Track Discovery Engine Triage Receipt (\texttt{paper/reproduce\_all.mjs}). Final engine credibility $= 0.9950$.}
+\label{tab:triage}
+\small
+\begin{tabular}{@{}llcccl@{}}
+\toprule
+ID & Candidate Module & Disjoint $K$ & Boundaries & $S_{\text{triage}}$ & Engine Verdict \\
+\midrule
+\texttt{CTRL-CRANK} & Elastic Word-Salad Control & 3 & 0 & $0.0000$ & \texttt{REJECTED\_ELASTIC\_CRANK} \\
+\texttt{CTRL-BLOAT} & Overengineered Epicycle Bloat & 2 & 1 & $0.0490$ & \texttt{REJECTED\_LOW\_AMORTIZATION\_BLOAT} \\
+\midrule
+\texttt{RUNG-0} & Origami--Maxwell--Pincer LOD Atlas & 4 & 3 & $0.8936$ & \texttt{PROMOTED\_TRACK\_1} \\
+\texttt{RUNG-1} & Cycle-Space Winding \& Flux 2-Forms & 3 & 3 & $0.8386$ & \texttt{PROMOTED\_TRACK\_1} \\
+\texttt{GENESIS-BBP-CHI} & Recursive Bridges (BBP, Physarum, $\chi$) & 3 & 3 & $0.7783$ & \texttt{PROMOTED\_TRACK\_1} \\
+\texttt{RUNG-2} & Ultrametric Trees \& $\mathbb{Z}_2$ Shattering & 3 & 2 & $0.8482$ & \texttt{PROMOTED\_TRACK\_1} \\
+\texttt{RUNG-3-4} & $U(1)$ Berry/$q$-Machine/Bell \& $SU(2)$ & 4 & 2 & $0.8846$ & \texttt{PROMOTED\_TRACK\_1} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Discussion: Honest Outer Wall and Reproducibility}
+Two deliberate design choices define the scope of this work. First, rather than claiming priority over established pillars (origami multistability, Schnakenberg cycles, TUR, BBP, Physarum, crypticity, Parisi RSB, Berry phase, or $q$-machines), we use them as zero-assumption benchmarks inside a single unifying $H_1$-Holonomy architecture paired with original 2D Pincer Adaptive-LOD scaling, continuous curl breakdown/Helmholtz rescue, an honest off-lattice DEM falsification, and an executable Two-Track Discovery Engine. Second, we explicitly mark the outer wall of the entire static ladder: \textbf{active adversarial / Goodhart co-evolution}~\cite{Strathern1997}, where strategic opponents actively rewrite network topology faster than any fixed holonomy group can converge. Extending the Two-Track Engine into moving-target minimax geometry remains an open frontier.
+
+\paragraph{Reproducibility.} Every numerical value, bootstrap standard error, triage verdict, JSON receipt (\texttt{paper/results.json}), and vector figure in this manuscript is regenerated deterministically from zero external dependencies in $<9\text{ s}$ via \texttt{node paper/reproduce\_all.mjs}. Pre-converted vector \texttt{.pdf} figures are bundled directly in \texttt{figures/} for standard \texttt{pdflatex} and arXiv compilation.
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+
+\end{document}

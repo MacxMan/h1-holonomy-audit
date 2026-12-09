@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 315" width="900" height="315" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="315" fill="#ffffff"/>
+  <text x="450" y="24" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Figure 3: Sharp Phase Boundaries &amp; Collapse Dials Across Rungs 2–4</text>
+
+  <!-- Panel A: BBP -->
+  <text x="162" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">(A) High-D BBP Wall (θc = 0.707)</text>
+  <rect x="45" y="70" width="235" height="170" fill="#f8fafc" stroke="#cbd5e1"/>
+  <line x1="98.6" y1="70" x2="98.6" y2="240" stroke="#dc2626" stroke-dasharray="4,3" stroke-width="1.3"/>
+  <polyline fill="none" stroke="#64748b" stroke-width="1.8" stroke-dasharray="4,2" points="64.0,240.0 86.7,240.0 98.1,240.0 128.4,173.5 181.5,130.8 272.4,106.3"/>
+  <polyline fill="none" stroke="#2563eb" stroke-width="2.4" points="64.0,236.7 86.7,224.5 98.1,212.6 128.4,172.4 181.5,130.6 272.4,106.2"/>
+  <text x="162" y="262" text-anchor="middle" font-size="9.5" fill="#334155">Spike Strength θ (Blue: Empirical, Dashed: Exact)</text>
+
+  <!-- Panel B: 3-SAT -->
+  <text x="450" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">(B) Rung 2: Exact 2¹⁶ 3-SAT Shattering</text>
+  <rect x="335" y="70" width="230" height="170" fill="#f8fafc" stroke="#cbd5e1"/>
+  <polyline fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="4,2" points="335.0,75.0 400.7,75.0 446.7,75.0 486.1,88.2 512.4,114.6 565.0,187.2"/>
+  <polyline fill="none" stroke="#d97706" stroke-width="2.4" points="335.0,226.8 400.7,101.4 446.7,94.8 486.1,103.7 512.4,170.5 565.0,178.1"/>
+  <polyline fill="none" stroke="#7c3aed" stroke-width="2.4" points="335.0,236.0 400.7,168.4 446.7,130.8 486.1,105.5 512.4,100.7 565.0,86.5"/>
+  <text x="450" y="262" text-anchor="middle" font-size="9.5" fill="#334155">α = M/N (Green: SAT%, Orange: Shattered%, Purple: Frozen%)</text>
+
+  <!-- Panel C: Quantum Decoherence -->
+  <text x="742" y="52" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">(C) Rung 3: Decoherence Collapse Dial</text>
+  <rect x="625" y="70" width="235" height="170" fill="#f8fafc" stroke="#cbd5e1"/>
+  <line x1="693.8" y1="70" x2="693.8" y2="240" stroke="#dc2626" stroke-dasharray="4,3" stroke-width="1.3"/>
+  <line x1="625" y1="130.0" x2="860" y2="130.0" stroke="#94a3b8" stroke-dasharray="2,2"/>
+  <polyline fill="none" stroke="#0284c7" stroke-width="2.4" points="625.0,84.4 648.5,100.0 672.0,115.5 693.8,130.0 730.8,154.4 777.8,185.6 824.8,216.7 860.0,240.0"/>
+  <polyline fill="none" stroke="#be123c" stroke-width="2.4" points="625.0,149.2 648.5,136.6 672.0,125.8 693.8,117.2 730.8,105.6 777.8,95.3 824.8,89.7 860.0,88.5"/>
+  <text x="742" y="262" text-anchor="middle" font-size="9.5" fill="#334155">Dephasing p_dec (Blue: |S|/3, Red: Cq→Cμ, Line: p*=0.293)</text>
+</svg>
